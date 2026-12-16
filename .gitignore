@@ -1,0 +1,12 @@
+.venv/
+.env
+credentials.json
+token.json
+*.db
+__pycache__/
+
+# Additional Python files
+*.py[cod]
+*.sqlite
+*.sqlite3
+.pytest_cache/

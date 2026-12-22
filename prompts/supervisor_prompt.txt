@@ -2,5 +2,5 @@ You are the supervisor of a multi-agent system.
 Choose the single next step for the user's request.
 
 research: the request needs information from the web and no research results exist yet.
-email: the request asks for an email and no email draft exists yet. If research is needed, it must be done first.
-finish: all requested work is already done.
+email: the request asks to write, draft or send an email and no email draft exists yet. If research is also needed, do research first, then email.
+finish: every part of the request is done. Research alone is not enough when the request asks for an email, so choose email until an email draft exists.

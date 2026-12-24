@@ -6,7 +6,7 @@ A multi-agent system built with LangGraph. A Supervisor agent routes each reques
 
 | Member | Responsibility |
 |---|---|
-| [Member 1] | Initial project setup, Gemini client, Supervisor agent, Research agent and prompts | 
+| [Member 1] | Project sttructure, configuration, Gemini client, Supervisor agent, Research agent and prompts | 
 | [Member 2] | Email agent, web search tool, Gmail tool and prompt |
 | [Member 3] | State schema, routing, approval, workflow graph, SQLite checkpointer, main entry point |
 

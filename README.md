@@ -83,8 +83,8 @@ python main.py
 ## Example requests
 
 - Research only: `Research what LangGraph is.`
-- Email only: `Draft a short email to my teacher asking for a one day extension. Sign it as Salwa Fahim.`
-- Research and email: `Research what LangGraph is. Then write a short professional email to my teacher summarizing it, using only facts from the research. Sign it as Salwa Fahim. Send the email to your_email@gmail.com`
+- Email only: `Draft a short email to my teacher asking for a one day extension. Sign it as [your name].`
+- Research and email: `Research what LangGraph is. Then write a short professional email to my teacher summarizing it, using only facts from the research. Sign it as [your name]. Send the email to your_email@gmail.com`
 
 ## Tests we ran
 
